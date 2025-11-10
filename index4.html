@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xiva IT School</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #0a0a0a;
+      color: #f1f1f1;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: linear-gradient(90deg, #000, #0b1a3a);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: 700;
+      color: #00aaff;
+    }
+
+    nav a {
+      color: #ccc;
+      margin-left: 25px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00aaff;
+    }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(180deg, #000, #0b1a3a, #111);
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+      color: #00aaff;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #ccc;
+      margin: 20px 0;
+    }
+
+    .hero button {
+      background-color: #00aaff;
+      border: none;
+      padding: 15px 35px;
+      color: #fff;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .hero button:hover {
+      background-color: #0077cc;
+    }
+
+    .courses {
+      padding: 60px 20px;
+      text-align: center;
+      background-color: #111;
+    }
+
+    .courses h2 {
+      font-size: 36px;
+      color: #00aaff;
+      margin-bottom: 40px;
+    }
+
+    .course-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .course {
+      background-color: #1a1a1a;
+      width: 280px;
+      padding: 25px;
+      border-radius: 10px;
+      transition: transform 0.3s, background 0.3s;
+      box-shadow: 0 0 10px rgba(0, 170, 255, 0.2);
+    }
+
+    .course:hover {
+      transform: translateY(-8px);
+      background-color: #0b1a3a;
+    }
+
+    .course h3 {
+      color: #00aaff;
+      margin-bottom: 15px;
+    }
+
+    .course p {
+      color: #ccc;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .contact {
+      padding: 60px 20px;
+      background: linear-gradient(90deg, #0b1a3a, #000);
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 32px;
+      color: #00aaff;
+      margin-bottom: 25px;
+    }
+
+    .contact p {
+      color: #ccc;
+      font-size: 18px;
+      margin: 10px 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #000;
+      color: #666;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .hero h1 {
+        font-size: 36px;
+      }
+      .hero p {
+        font-size: 16px;
+      }
+      .course-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Xiva IT School</div>
+    <nav>
+      <a href="#home">Bosh sahifa</a>
+      <a href="#courses">Kurslar</a>
+      <a href="#contact">Bog‘lanish</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div>
+      <h1>Kelajak — texnologiyada!</h1>
+      <p>Frontend va Python kurslarida o‘qib, IT olamiga qadam qo‘ying!</p>
+      <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Bog‘lanish</button>
+    </div>
+  </section>
+
+  <section class="courses" id="courses">
+    <h2>Kurslarimiz</h2>
+    <div class="course-container">
+      <div class="course">
+        <h3>Frontend Development</h3>
+        <p>HTML, CSS, JavaScript yordamida zamonaviy saytlar yaratishni o‘rganing. Amaliy loyiha asosida ta’lim.</p>
+      </div>
+      <div class="course">
+        <h3>Python Programming</h3>
+        <p>Dasturlashni Python orqali o‘rganing: avtomatlashtirish, veb va sun’iy intellekt loyihalari uchun ideal tanlov.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Biz bilan bog‘lanish</h2>
+    <p>📍 Manzil: Xiva shahar, IT Park binosi</p>
+    <p>📞 Telefon: +998 97 456 92 80</p>
+    <p>✉️ Email: info@xivaitschool.uz</p>
+    <p><a href="https://t.me/xivaitschool" style="color:#00aaff; text-decoration:none;">Telegram orqali yozish</a></p>
+  </section>
+
+  <footer>
+    © 2025 Xiva IT School. Barcha huquqlar himoyalangan.
+  </footer>
+</body>
+</html>
